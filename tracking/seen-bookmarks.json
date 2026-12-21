@@ -1,4 +1,20 @@
 {
-  "proposed": [],
-  "built": []
+  "proposed": [
+    {
+      "slug": "hyperframes-gig-promo",
+      "name": "HyperFrames",
+      "sourceUrl": "https://x.com/GMIDave/status/2133804579577807226",
+      "repoUrl": "https://github.com/heygen-com/hyperframes",
+      "date": "2026-12-21"
+    }
+  ],
+  "built": [
+    {
+      "slug": "hyperframes-gig-promo",
+      "name": "HyperFrames",
+      "sourceUrl": "https://x.com/GMIDave/status/2133804579577807226",
+      "repoUrl": "https://github.com/heygen-com/hyperframes",
+      "date": "2026-12-21"
+    }
+  ]
 }
