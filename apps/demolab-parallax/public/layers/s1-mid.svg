@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <radialGradient id="lampGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fde68a" stop-opacity="0.95"/>
+      <stop offset="35%" stop-color="#f59e0b" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Congress Avenue Bridge Arches (transparent upper 72%) -->
+  <g fill="#120b10">
+    <rect x="0" y="810" width="1920" height="24"/>
+    <path d="M0 834 L1920 834 L1920 1080 L0 1080 Z
+             M90 1080 A170 145 0 0 1 430 1080 Z
+             M500 1080 A170 145 0 0 1 840 1080 Z
+             M910 1080 A170 145 0 0 1 1250 1080 Z
+             M1320 1080 A170 145 0 0 1 1660 1080 Z"
+          fill-rule="evenodd"/>
+  </g>
+
+  <!-- Warm bridge streetlamps -->
+  <g>
+    <g transform="translate(260,770)"><rect x="-2" y="0" width="4" height="42" fill="#1a1216"/><circle cx="0" cy="-2" r="26" fill="url(#lampGlow)"/><circle cx="0" cy="-2" r="4" fill="#fffbeb"/></g>
+    <g transform="translate(670,770)"><rect x="-2" y="0" width="4" height="42" fill="#1a1216"/><circle cx="0" cy="-2" r="26" fill="url(#lampGlow)"/><circle cx="0" cy="-2" r="4" fill="#fffbeb"/></g>
+    <g transform="translate(1080,770)"><rect x="-2" y="0" width="4" height="42" fill="#1a1216"/><circle cx="0" cy="-2" r="26" fill="url(#lampGlow)"/><circle cx="0" cy="-2" r="4" fill="#fffbeb"/></g>
+    <g transform="translate(1490,770)"><rect x="-2" y="0" width="4" height="42" fill="#1a1216"/><circle cx="0" cy="-2" r="26" fill="url(#lampGlow)"/><circle cx="0" cy="-2" r="4" fill="#fffbeb"/></g>
+  </g>
+
+  <!-- Congress Ave Bats sweeping into the twilight -->
+  <g fill="#160c13" opacity="0.88">
+    <path d="M1110 660 Q1122 648 1134 657 Q1146 648 1158 660 Q1146 656 1134 664 Q1122 656 1110 660 Z"/>
+    <path d="M1180 618 Q1190 608 1200 615 Q1210 608 1220 618 Q1210 615 1200 621 Q1190 615 1180 618 Z"/>
+    <path d="M1245 585 Q1258 572 1270 582 Q1282 572 1295 585 Q1282 580 1270 589 Q1258 580 1245 585 Z"/>
+    <path d="M1320 538 Q1330 528 1340 535 Q1350 528 1360 538 Q1350 534 1340 541 Q1330 534 1320 538 Z"/>
+    <path d="M1395 496 Q1408 483 1420 492 Q1432 483 1445 496 Q1432 491 1420 500 Q1408 491 1395 496 Z"/>
+    <path d="M1290 632 Q1299 623 1308 629 Q1317 623 1326 632 Q1317 629 1308 635 Q1299 629 1290 632 Z"/>
+    <path d="M1480 456 Q1490 446 1500 453 Q1510 446 1520 456 Q1510 452 1500 458 Q1490 452 1480 456 Z"/>
+    <path d="M1030 704 Q1040 694 1050 701 Q1060 694 1070 704 Q1060 700 1050 706 Q1040 700 1030 704 Z"/>
+    <path d="M1550 420 Q1562 409 1574 417 Q1586 409 1598 420 Q1586 416 1574 424 Q1562 416 1550 420 Z"/>
+  </g>
+</svg>

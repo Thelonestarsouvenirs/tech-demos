@@ -14,6 +14,14 @@
       "sourceUrl": "https://x.com/TechByNagma/status/2134979982867005686",
       "repoUrl": "https://github.com/pascalorg/editor",
       "date": "2026-12-22"
+    },
+    {
+      "id": "2137534912529928607",
+      "slug": "demolab-parallax",
+      "name": "Gemini DemoLab",
+      "sourceUrl": "https://x.com/xutadi/status/2137534912529928607",
+      "repoUrl": "https://github.com/google-gemini/demolab",
+      "date": "2026-12-28"
     }
   ],
   "built": [
@@ -31,6 +39,14 @@
       "sourceUrl": "https://x.com/TechByNagma/status/2134979982867005686",
       "repoUrl": "https://github.com/pascalorg/editor",
       "date": "2026-12-22"
+    },
+    {
+      "id": "2137534912529928607",
+      "slug": "demolab-parallax",
+      "name": "Gemini DemoLab",
+      "sourceUrl": "https://x.com/xutadi/status/2137534912529928607",
+      "repoUrl": "https://github.com/google-gemini/demolab",
+      "date": "2026-12-28"
     }
   ]
 }

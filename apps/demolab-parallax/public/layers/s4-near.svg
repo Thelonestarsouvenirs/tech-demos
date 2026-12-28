@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <radialGradient id="nearBokeh" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fde68a" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Ultra-close near-lens foreground silhouettes (bottom-left & bottom-right corners) -->
+  <path d="M0 845 C95 820 185 880 230 965 L280 1080 L0 1080 Z" fill="#090407"/>
+  <path d="M128 860 L92 675 Q108 655 128 672 L166 855 Z" fill="#090407" stroke="#fbbf24" stroke-opacity="0.4" stroke-width="2.5"/>
+
+  <path d="M1920 835 C1810 815 1720 885 1670 970 L1615 1080 L1920 1080 Z" fill="#090407"/>
+  <path d="M1775 855 L1818 665 Q1798 648 1780 665 L1740 852 Z" fill="#090407" stroke="#fb7185" stroke-opacity="0.42" stroke-width="2.5"/>
+
+  <!-- Warm near-lens golden dust motes & bokeh -->
+  <circle cx="290" cy="790" r="38" fill="url(#nearBokeh)"/>
+  <circle cx="1615" cy="765" r="44" fill="url(#nearBokeh)"/>
+  <circle cx="1510" cy="910" r="26" fill="url(#nearBokeh)"/>
+  <circle cx="420" cy="925" r="28" fill="url(#nearBokeh)"/>
+</svg>
