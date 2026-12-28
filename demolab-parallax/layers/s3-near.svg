@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <radialGradient id="ledGreen" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#4ade80"/><stop offset="100%" stop-color="#22c55e" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ledAmber" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fbbf24"/><stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ledRed" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fb7185"/><stop offset="100%" stop-color="#e11d48" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Near-lens stage monitor wedges along bottom edge -->
+  <polygon points="85,1080 155,905 495,930 555,1080" fill="#0d090a" stroke="#f59e0b" stroke-opacity="0.28" stroke-width="2.5"/>
+  <polygon points="180,930 475,950 515,1065 135,1065" fill="#171213"/>
+
+  <polygon points="1385,1080 1445,920 1795,895 1865,1080" fill="#0d090a" stroke="#fb7185" stroke-opacity="0.28" stroke-width="2.5"/>
+  <polygon points="1470,942 1775,920 1825,1065 1425,1065" fill="#171213"/>
+
+  <!-- Glowing guitar pedalboard in center-bottom foreground -->
+  <g transform="translate(765, 978)">
+    <rect x="0" y="16" width="390" height="86" rx="8" fill="#120e10" stroke="#3f3338" stroke-width="2"/>
+    <rect x="28" y="28" width="56" height="54" rx="4" fill="#1f1a1d"/>
+    <rect x="104" y="28" width="56" height="54" rx="4" fill="#1f1a1d"/>
+    <rect x="180" y="28" width="56" height="54" rx="4" fill="#1f1a1d"/>
+    <rect x="256" y="28" width="56" height="54" rx="4" fill="#1f1a1d"/>
+    <circle cx="56" cy="44" r="14" fill="url(#ledGreen)"/><circle cx="56" cy="44" r="3.5" fill="#bbf7d0"/>
+    <circle cx="132" cy="44" r="14" fill="url(#ledAmber)"/><circle cx="132" cy="44" r="3.5" fill="#fef08a"/>
+    <circle cx="208" cy="44" r="14" fill="url(#ledRed)"/><circle cx="208" cy="44" r="3.5" fill="#ffe4e6"/>
+    <circle cx="284" cy="44" r="14" fill="url(#ledAmber)"/><circle cx="284" cy="44" r="3.5" fill="#fef08a"/>
+  </g>
+
+  <!-- Overhead left foreground cable / truss corner frame -->
+  <path d="M0 0 L280 0 L0 190 Z" fill="#080608" opacity="0.88"/>
+</svg>

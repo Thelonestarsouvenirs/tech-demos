@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <radialGradient id="phoneGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fffbeb" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#fbbf24" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Packed Austin Dancefloor Crowd Silhouettes (lower 42%) -->
+  <g fill="#12080d" stroke="#f59e0b" stroke-opacity="0.24" stroke-width="2">
+    <!-- Crowd heads & shoulders wave -->
+    <path d="M0 1080 L0 790 Q55 740 115 790 Q175 725 240 785 Q305 745 365 790 Q430 715 495 782
+             Q560 735 630 785 Q700 720 770 782 Q835 740 905 788 Q975 718 1045 785
+             Q1115 735 1185 785 Q1255 725 1325 788 Q1395 738 1465 785 Q1535 722 1605 785
+             Q1675 740 1745 785 Q1825 730 1920 785 L1920 1080 Z"/>
+  </g>
+
+  <!-- Raised hands silhouetted against golden encore wash -->
+  <g fill="#14090e" stroke="#fbbf24" stroke-opacity="0.32" stroke-width="2">
+    <path d="M195 775 L178 655 L198 648 L216 770 Z"/>
+    <path d="M440 760 L452 630 L472 634 L462 762 Z"/>
+    <path d="M685 765 L665 620 L688 616 L710 765 Z"/>
+    <path d="M980 755 L992 612 L1014 616 L1004 758 Z"/>
+    <path d="M1260 760 L1242 632 L1264 628 L1284 762 Z"/>
+    <path d="M1535 758 L1555 625 L1576 630 L1558 762 Z"/>
+    <path d="M1750 768 L1735 650 L1755 646 L1772 768 Z"/>
+  </g>
+
+  <!-- Glowing raised phone lights in the crowd -->
+  <g>
+    <circle cx="462" cy="628" r="24" fill="url(#phoneGlow)"/><rect x="457" y="618" width="10" height="16" rx="2" fill="#fffbeb"/>
+    <circle cx="1003" cy="610" r="28" fill="url(#phoneGlow)"/><rect x="998" y="600" width="10" height="16" rx="2" fill="#fffbeb"/>
+    <circle cx="1566" cy="624" r="24" fill="url(#phoneGlow)"/><rect x="1561" y="614" width="10" height="16" rx="2" fill="#fffbeb"/>
+  </g>
+</svg>

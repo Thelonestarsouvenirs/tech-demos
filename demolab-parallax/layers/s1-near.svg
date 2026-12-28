@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <filter id="neonBloom" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="brickSide" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0b0709"/>
+      <stop offset="85%" stop-color="#1c1114"/>
+      <stop offset="100%" stop-color="#2b1719"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Near-lens left Sixth St brick facade & balcony rail (framing left edge) -->
+  <path d="M0 0 L155 0 L132 1080 L0 1080 Z" fill="url(#brickSide)"/>
+  <!-- Balcony ironwork silhouette jutting slightly inward -->
+  <g stroke="#0e090b" stroke-width="6" fill="none">
+    <path d="M136 690 L265 690 L265 880 L130 880"/>
+    <line x1="168" y1="690" x2="168" y2="880"/>
+    <line x1="200" y1="690" x2="200" y2="880"/>
+    <line x1="232" y1="690" x2="232" y2="880"/>
+  </g>
+  <!-- Warm rim light along brick edge -->
+  <line x1="154" y1="0" x2="131" y2="1080" stroke="#f59e0b" stroke-opacity="0.32" stroke-width="3"/>
+
+  <!-- Near-lens right marquee sign ("LIVE MUSIC") overlapping Z-sandwiched cover title edge -->
+  <g transform="translate(1595, 195)">
+    <!-- Mounting brackets -->
+    <rect x="210" y="34" width="120" height="12" fill="#120b0d"/>
+    <rect x="210" y="218" width="120" height="12" fill="#120b0d"/>
+    <!-- Vintage sign casing -->
+    <rect x="0" y="0" width="230" height="270" rx="18" fill="#160c10" stroke="#e11d48" stroke-width="4" filter="url(#neonBloom)"/>
+    <rect x="14" y="14" width="202" height="242" rx="11" fill="none" stroke="#fbbf24" stroke-width="2.5" opacity="0.9"/>
+    <text x="115" y="92" text-anchor="middle" font-family="Impact, 'Bebas Neue', sans-serif" font-size="56" letter-spacing="5" fill="#fff1f2" filter="url(#neonBloom)">LIVE</text>
+    <text x="115" y="156" text-anchor="middle" font-family="Impact, 'Bebas Neue', sans-serif" font-size="48" letter-spacing="4" fill="#fde68a" filter="url(#neonBloom)">MUSIC</text>
+    <line x1="36" y1="184" x2="194" y2="184" stroke="#f43f5e" stroke-width="2.5" opacity="0.85"/>
+    <text x="115" y="222" text-anchor="middle" font-family="monospace" font-weight="700" font-size="18" letter-spacing="4" fill="#fca5a5">SIXTH ST</text>
+  </g>
+
+  <!-- Near-lens bottom foreground silhouette (rooftop parapet & guitar headstock) overlapping bottom edge of cover title -->
+  <path d="M0 955 L520 970 L660 935 L1180 960 L1410 925 L1920 960 L1920 1080 L0 1080 Z" fill="#090608"/>
+  <!-- Foreground electric guitar neck/headstock rising from bottom-right -->
+  <g transform="translate(1390, 745) rotate(-14)" fill="#10090b" stroke="#f59e0b" stroke-opacity="0.32" stroke-width="2">
+    <path d="M35 340 L52 95 L22 72 L36 10 Q66 -8 92 22 L84 88 L98 340 Z"/>
+    <circle cx="32" cy="48" r="5" fill="#d97706" stroke="none"/>
+    <circle cx="35" cy="30" r="5" fill="#d97706" stroke="none"/>
+    <circle cx="38" cy="12" r="5" fill="#d97706" stroke="none"/>
+    <circle cx="88" cy="48" r="5" fill="#d97706" stroke="none"/>
+    <circle cx="85" cy="30" r="5" fill="#d97706" stroke="none"/>
+  </g>
+</svg>
