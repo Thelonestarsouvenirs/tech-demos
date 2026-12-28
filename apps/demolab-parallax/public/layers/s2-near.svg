@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <!-- Foreground coiled XLR cables on bottom-left -->
+  <g fill="none" stroke="#0c0908" stroke-linecap="round">
+    <ellipse cx="265" cy="968" rx="145" ry="38" stroke-width="18"/>
+    <ellipse cx="272" cy="958" rx="125" ry="31" stroke="#1f1816" stroke-width="10"/>
+    <path d="M118 972 Q42 990 0 1035" stroke-width="16"/>
+    <path d="M405 975 Q560 995 720 1080" stroke-width="14"/>
+  </g>
+  <!-- Silver XLR connector glint -->
+  <rect x="390" y="958" width="34" height="14" rx="3" fill="#78716c" transform="rotate(14 390 958)"/>
+
+  <!-- Foreground boom mic stand silhouette on left edge -->
+  <g stroke="#0e0a09" stroke-linecap="round">
+    <line x1="92" y1="220" x2="92" y2="1080" stroke-width="14"/>
+    <line x1="35" y1="275" x2="295" y2="178" stroke-width="10"/>
+    <ellipse cx="308" cy="172" rx="22" ry="14" fill="#1c1614" transform="rotate(-20 308 172)"/>
+    <!-- Warm amber rim highlight -->
+    <line x1="99" y1="220" x2="99" y2="1080" stroke="#f59e0b" stroke-opacity="0.24" stroke-width="2"/>
+  </g>
+
+  <!-- Foreground guitar body leaning in at bottom-right -->
+  <g transform="translate(1540, 740) rotate(12)">
+    <path d="M90 0 C180 0 245 75 230 175 C218 255 270 300 265 370 L0 370 C-20 265 25 220 35 160 C46 95 10 0 90 0 Z" fill="#140c0a" stroke="#b45309" stroke-opacity="0.35" stroke-width="3"/>
+    <rect x="92" y="135" width="76" height="24" rx="4" fill="#292524"/>
+    <rect x="92" y="180" width="76" height="24" rx="4" fill="#292524"/>
+    <circle cx="195" cy="245" r="10" fill="#d97706" opacity="0.65"/>
+    <circle cx="185" cy="280" r="10" fill="#d97706" opacity="0.65"/>
+  </g>
+</svg>

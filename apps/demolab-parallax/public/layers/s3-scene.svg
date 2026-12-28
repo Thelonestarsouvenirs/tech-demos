@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <linearGradient id="stageBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#07050a"/>
+      <stop offset="50%" stop-color="#140b18"/>
+      <stop offset="100%" stop-color="#1a0d0a"/>
+    </linearGradient>
+    <linearGradient id="beamAmber" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#fde68a" stop-opacity="0.62"/>
+      <stop offset="55%" stop-color="#f59e0b" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="beamCrimson" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#fb7185" stop-opacity="0.55"/>
+      <stop offset="55%" stop-color="#e11d48" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#e11d48" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="beamBlue" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.42"/>
+      <stop offset="60%" stop-color="#2563eb" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#1d4ed8" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="hazeBack" cx="62%" cy="68%" r="48%">
+      <stop offset="0%" stop-color="#f97316" stop-opacity="0.42"/>
+      <stop offset="45%" stop-color="#9f1239" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#07050a" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="beamBlur"><feGaussianBlur stdDeviation="14"/></filter>
+  </defs>
+
+  <rect width="1920" height="1080" fill="url(#stageBg)"/>
+  <rect width="1920" height="1080" fill="url(#hazeBack)"/>
+
+  <!-- Overhead lighting truss -->
+  <g stroke="#272026" stroke-width="5">
+    <line x1="0" y1="54" x2="1920" y2="54"/>
+    <line x1="0" y1="92" x2="1920" y2="92"/>
+    <line x1="180" y1="54" x2="220" y2="92"/><line x1="340" y1="54" x2="380" y2="92"/>
+    <line x1="580" y1="54" x2="620" y2="92"/><line x1="880" y1="54" x2="920" y2="92"/>
+    <line x1="1180" y1="54" x2="1220" y2="92"/><line x1="1480" y1="54" x2="1520" y2="92"/>
+  </g>
+
+  <!-- Sweeping Volumetric Spotlight Beams (kept clear of upper-left copy pocket) -->
+  <g filter="url(#beamBlur)">
+    <polygon points="940,92 1005,92 1380,1080 680,1080" fill="url(#beamAmber)"/>
+    <polygon points="1240,92 1300,92 1780,1080 1050,1080" fill="url(#beamCrimson)"/>
+    <polygon points="1540,92 1595,92 1920,960 1240,1080" fill="url(#beamAmber)" opacity="0.72"/>
+    <polygon points="690,92 745,92 1060,1080 420,1080" fill="url(#beamBlue)" opacity="0.65"/>
+  </g>
+
+  <!-- Glowing fixture lenses on truss -->
+  <g>
+    <circle cx="718" cy="94" r="10" fill="#93c5fd"/>
+    <circle cx="972" cy="94" r="12" fill="#fef08a"/>
+    <circle cx="1270" cy="94" r="12" fill="#fda4af"/>
+    <circle cx="1568" cy="94" r="11" fill="#fde68a"/>
+  </g>
+
+  <!-- Glowing vacuum-tube stage backwash -->
+  <rect x="0" y="845" width="1920" height="235" fill="#12090a"/>
+  <rect x="640" y="838" width="960" height="10" fill="#f59e0b" opacity="0.45" filter="url(#beamBlur)"/>
+
+  <!-- Calm dark pocket upper-left for copy -->
+  <radialGradient id="s3Pocket" cx="22%" cy="32%" r="48%">
+    <stop offset="0%" stop-color="#07050a" stop-opacity="0.72"/>
+    <stop offset="100%" stop-color="#07050a" stop-opacity="0"/>
+  </radialGradient>
+  <rect width="1920" height="1080" fill="url(#s3Pocket)"/>
+</svg>
